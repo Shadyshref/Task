@@ -15,14 +15,11 @@ server/dist/
 *.tsbuildinfo
 
 # Environment files
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
 # VSCode
-.vscode/
 
 # Mac / Windows files
 .DS_Store
@@ -30,3 +27,5 @@ Thumbs.db
 
 # Optional: coverage
 coverage/
+config.bat
+node_modules
